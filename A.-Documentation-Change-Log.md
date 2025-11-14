@@ -1,13 +1,13 @@
 | Rev. | Description of Change/Addition | Authors| Date|
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Initial commit  |Matija Zonjić| 20.10.2025 |
-|  0.2 | Update dependency versions | Viktor Bennedeti | 3.11.2025 |
+|  0.2 | Update dependency versions | Viktor Benedetti | 3.11.2025 |
 |  0.4 | Refactor theme and colors for a new visual style  | David Brozović | 10.11.2025 |
 |  0.5 | Added icon | Leon Lav Žarak | 13.11.2025 |
 |  0.6 | Fixed login icon | Marko Herceg | 13.11.2025 |
 |  0.7 | Aesthetic changes | Leon Lav Žarak | 13.11.2025 |
 |  0.8 | New funcionalities implemented(questionnaire and home tab) | Leon Lav Žarak, David Brozović, Marko Herceg |  13.11.2025 |
-|  0.9 | Fixed questionnaire and added google sign-in buttons | Viktor Bennedeti | 14.11.2025 |
+|  0.9 | Fixed questionnaire and added google sign-in buttons | Viktor Benedetti | 14.11.2025 |
 |  0.10 |                       |         |            |
 
 
