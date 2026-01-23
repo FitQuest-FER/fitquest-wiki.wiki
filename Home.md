@@ -1,6 +1,5 @@
-# FitQuest – Software Engineering Project
-
-Software Engineering (2025/2026)  
+# FitQuest – Software Engineering Project(2025/2026)
+   
 University of Zagreb  
 Faculty of Electrical Engineering and Computing  
 
