@@ -8,7 +8,7 @@
 |  0.7 | Aesthetic changes | Leon Lav Žarak | 13.11.2025 |
 |  0.8 | New funcionalities implemented(questionnaire and home tab) | Leon Lav Žarak, David Brozović, Marko Herceg |  13.11.2025 |
 |  0.9 | Fixed questionnaire and added google sign-in buttons | Viktor Benedetti | 14.11.2025 |
-|  0.10 | Added UML Case Diagrams |  Sandro Krešić  |   14.11.2025       |
+|  0.10 | Added UML Case Diagrams |  Sandro Krešić, Marko Herceg  |   14.11.2025       |
 |  0.11 |    Implement better working Google Sign-In and JWT auth                 |     Viktor Benedetti    |       15.11.2025.     |
 |  0.12 |               Refactored Project Structure & Added Admin Login System        |    Matija Zonjić     |     15.11.2025.       |
 |  0.12 |        Admin authentication, code fixing, questionnaire to backend        |     Matija Zonjić    |      15.11.2025.       |
