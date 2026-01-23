@@ -18,6 +18,6 @@
 |  0.16 | Daily challenges and streaks API, added URL to sample content builder | Matija Zonjić | 21.1.2026. |
 |  0.17 | added notification reminders service, connected profile to backend | Viktor Benedetti | 22.1.2026. |
 |  0.18 |    Added APIs for reminders, mood and habit tracking, ratings, personalized reccomendations  | Matija Zonjić | 23.1.2026. |
-|  0.19 |   Fixe Google Authentication bug       | Viktor Benedetti | 23.1.2026. |
+|  0.19 |   Fixed Google Authentication bug       | Viktor Benedetti | 23.1.2026. |
 
 > Change Log contains a list of changes made throughout the entire lifecycle of the subject of record (documentation, project, etc.). The primary purpose is to track the progress of each change based on its review, approval (or rejection), implementation, and closure. Moreover, a good change log also includes the date of the change and its impact on the project in terms of risks, time, and costs. All these changes are communicated to stakeholders. Furthermore, rejected changes are also included in the change history.
