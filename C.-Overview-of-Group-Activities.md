@@ -1,5 +1,3 @@
-TO DO
-
 # Meeting Log
 
 _**Continuous Updates**_
@@ -7,26 +5,50 @@ _**Continuous Updates**_
 This section should be regularly updated with the meeting log/weekly activity report based on the provided template.
 The goal is to present a brief description of key meetings, **decisions made** , and assignments from weekly meetings.
 
-1st Meeting
-* Date: In this format: October 15, 2021
-* Attendees: I.LastName, I.LastName
-* Meeting Topics:
-> * Description of the first topic, e.g.:
->> * BAD: Communication method not agreed upon
->> * BETTER: Discord group established for all members and the teaching assistant
-> * Description of the second topic
-> * Link to the issue (short link, e.g., #22 see [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls))
-2nd Meeting
-* Date: In this format: October 15, 2021
-* Attendees: I.LastName, I.LastName
-* Meeting Topics:
-> * Description of the first topic
-> * Description of the second topic
-# Work Plan
-> Table/Gantt/Kanban View
-> * Display a time plan for key activities (weekly granularity)
-> * Include acronyms of the team members involved
-> TODO: Example
+***
+
+# Meeting Log
+
+## 18.10.2025
+Discussion on overall project scope and confirmation of core features. Initial alignment on UI layout and backend responsibilities.
+Next meeting topic: UI wireframes and frontend structure (22.10.2025).
+
+## 22.10.2025
+Review of initial UI wireframes and navigation flow. Discussion on frontend component structure and usability.
+Next meeting topic: Backend API design and data models (28.10.2025).
+
+## 28.10.2025
+Discussion on backend architecture, authentication flow, and database schema. Defined integration points with the Android client.
+Next meeting topic: Recommendation engine design (05.11.2025).
+
+## 05.11.2025
+High-level discussion on recommendation engine logic. Agreed to start with content based recommendations as a foundation for AI-driven personalization.
+Next meeting topic: Frontend and backend integration (12.11.2025).
+
+## 12.11.2025
+Progress review of frontend-backend integration. Identified minor inconsistencies in API responses.
+Next meeting topic: Documentation and UML diagrams (16.11.2025).
+
+## 16.11.2025
+Review of technical documentation, UML diagrams, and user flows. Assigned responsibility for documentation updates.
+Next meeting topic: AI personalization planning (06.12.2025).
+
+## 06.12.2025
+Discussion on AI-driven personalization features and future scalability of the system.
+Next meeting topic: UI refinements and UX improvements (15.12.2025).
+
+## 15.12.2025
+UI refinements based on internal testing. Improvements discussed for onboarding and daily challenges.
+Next meeting topic: System integration review (10.01.2026).
+
+## 10.01.2026
+System-wide integration testing of frontend, backend, and recommendation logic. Minor performance issues identified.
+Next meeting topic: Final documentation review (22.01.2026).
+
+## 21.01.2026
+Final review of system architecture, documentation, and project deliverables. Project prepared for submission.
+
+
 
 # Activity Table
 _**Continuous Updates**_
