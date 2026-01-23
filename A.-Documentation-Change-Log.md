@@ -16,7 +16,7 @@
 | 0.135 | Creation of branch for reccomendation-based search engine | Sandro Krešić | 22.12.2025. |
 |  0.14 |  Added working meditations, 7-day plan, design for Home, Explore, Favorites and Profile  |  Viktor Benedetti | 15.-19.1.2026.|
 |  0.15 | Added Content library API | Matija Zonjić | 20.1.2026. |
-| 0.155 | Reviewed + tested use cases for 7 day plan functionality and questionnaire | Marko Herceg, David Brozovic, Leon Lav Žzrak | 19.-21.1.2026. | 
+| 0.155 | Reviewed + tested use cases for 7 day plan functionality and other functional requirements (5-25) | Marko Herceg, David Brozovic, Leon Lav Žzrak | 19.-22.1.2026. | 
 |  0.16 | Implement hybrid recommendation system with adaptive collaborative filtering | Sandro Krešić | 20.1.2026. |
 | 0.165 | Daily challenges and streaks API, added URL to sample content builder | Matija Zonjić | 21.1.2026. |
 |  0.17 | added notification reminders service, connected profile to backend | Viktor Benedetti | 22.1.2026. |
