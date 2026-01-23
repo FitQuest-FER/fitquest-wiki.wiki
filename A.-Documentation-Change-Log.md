@@ -13,7 +13,7 @@
 |  0.12 |               Refactored Project Structure & Added Admin Login System        |    Matija Zonjić     |     15.11.2025.       |
 |  0.12 |        Admin authentication, code fixing, questionnaire to backend        |     Matija Zonjić    |      15.11.2025.       |
 |  0.13 |  Fixed 7 day plan functionality and storing issue to DataBase                 |    Viktor Benedetti     | 13.12.2025.    |
-|  0.14 |  Added working meditations, 7-day plan, design for Home, Explore, Favorites and Profile  |  Viktor Benedetti | 15.-19-1.2026.|
+|  0.14 |  Added working meditations, 7-day plan, design for Home, Explore, Favorites and Profile  |  Viktor Benedetti | 15.-19.1.2026.|
 |  0.15 | 
 |  0.16 |
 |  0.17 |
