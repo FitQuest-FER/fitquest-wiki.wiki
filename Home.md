@@ -1,20 +1,15 @@
-# Software Engineering (2025/2026)
+# FitQuest – Software Engineering Project
 
-## University of Zagreb  
-## Faculty of Electrical Engineering and Computing
+Software Engineering (2025/2026)  
+University of Zagreb  
+Faculty of Electrical Engineering and Computing  
 
----
+**App Name:** FitQuest  
+**Team:** 1.3 
+**Instructor:** Saša Kendjel  
+**Demonstrator:** Roko Markov  
 
-## App Name: Fitquest
-
-### Team: L-A-1.3 
-
-### Instructor: Saša Kendjel  
-### Demonstrator: Roko Markov  
-
----
-
-### Team Members:
+**Team Members:**  
 - Sandro Krešić sandro.kresic@fer.unizg.hr
 - David Brozović david.brozovic@fer.unizg.hr
 - Viktor Benedetti viktor.benedetti@fer.unizg.hr
