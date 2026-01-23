@@ -3,9 +3,9 @@
 University of Zagreb  
 Faculty of Electrical Engineering and Computing  
 
-**App Name:** FitQuest  
+**App Name:** FitQuest 
 **Team:** 1.3
-**Instructor:** Saša Kendjel  
+**Instructor:** Saša Kendjel
 **Demonstrator:** Roko Markov  
 
 **Team Members:**  
