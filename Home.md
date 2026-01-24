@@ -5,6 +5,9 @@
 ***
 
 ## App Name: FitQuest
+### Download the app on your phone via this link: https://fq-app.9cb.dev/fitquest-2.apk
+
+---
 
 ### Team: SG01.3  
 ### Instructor: Saša Kendjel  
