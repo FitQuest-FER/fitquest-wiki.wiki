@@ -2,6 +2,11 @@
 
 _**Continuous Updates**_
 
+## 13.10.2025
+Lab meeting, discussed individually and with the professor how to best approach admin-roles and how to decide on the complexity level.
+Discussed implementing Google Calendar as a FR and how to find the best server domain while staying free.
+First in-person meeting topic: functionality discussion and work plan for the app (Thursday on the same week).
+
 ## 18.10.2025
 Discussion on project kickoff, repository setup, and initial system architecture planning.
 Next meeting topic: Initial implementation and dependency setup (22.10.2025).
