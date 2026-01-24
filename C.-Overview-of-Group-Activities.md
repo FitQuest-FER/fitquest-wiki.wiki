@@ -52,7 +52,12 @@ The project did not follow a strictly time-tracked workflow per individual contr
 
 # Change Overview Diagram
 
-TO DO
+These diagrams show commits in the fitquest core and app github page, respectively.
+
+<img width="1200" height="512" alt="Commits over time" src="https://github.com/user-attachments/assets/3340993a-2228-4a56-99b2-baa3faeb3188" />
+
+<img width="1200" height="512" alt="Commits over time-2" src="https://github.com/user-attachments/assets/9fe07b1a-32d5-4205-b9f7-0e4e3283c8ed" />
+
 
 # Key Challenges and Solutions
 
